@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.2",
-    "url":  "https://raw.githubusercontent.com/GhufranAliNaqvi/rickshaw-rush-updates/main/bundles/1.0.2.zip",
-    "checksum":  "8f0747553e68715c0dd03d5a7cf51ffe8165e5282b341e8c59e6f317f1cf68a5",
-    "notes":  "More reliable update check",
+    "version":  "1.1.0",
+    "url":  "https://raw.githubusercontent.com/GhufranAliNaqvi/rickshaw-rush-updates/main/bundles/1.1.0.zip",
+    "checksum":  "cd1d7047f9e2984e715d8c01cdbc8d0690edf8dc5fb5f469f569ef228aaf1a4a",
+    "notes":  "3D views: driver\u0027s seat and behind the rickshaw",
     "date":  "2026-12-17"
 }
