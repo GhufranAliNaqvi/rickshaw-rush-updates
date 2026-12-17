@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.1",
-    "url":  "https://raw.githubusercontent.com/GhufranAliNaqvi/rickshaw-rush-updates/main/bundles/1.0.1.zip",
-    "checksum":  "67ec43abc84e3f1524a30a0309bf38348e660de3be04af897f382d7d6a28fe83",
-    "notes":  "Test of live updates",
+    "version":  "1.0.2",
+    "url":  "https://raw.githubusercontent.com/GhufranAliNaqvi/rickshaw-rush-updates/main/bundles/1.0.2.zip",
+    "checksum":  "8f0747553e68715c0dd03d5a7cf51ffe8165e5282b341e8c59e6f317f1cf68a5",
+    "notes":  "More reliable update check",
     "date":  "2026-12-17"
 }
